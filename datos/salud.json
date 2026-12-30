@@ -1,0 +1,1057 @@
+{
+ "escenas": [
+  {
+   "id": "recibir",
+   "n": "Recibir a la persona",
+   "r": "Saluda, preséntate y pregunta cómo prefiere comunicarse.",
+   "s": [
+    "decir-hola",
+    "buenos-dias",
+    "bienvenido",
+    "como-esta",
+    "nombre",
+    "cedula",
+    "sordo",
+    "interprete",
+    "necesitar",
+    "espere",
+    "un-momento",
+    "por-favor"
+   ],
+   "claves": [
+    {
+     "e": "¿Cuál es su nombre?",
+     "s": [
+      "tu",
+      "nombre",
+      "cual"
+     ]
+    },
+    {
+     "e": "¿Necesita intérprete?",
+     "s": [
+      "tu",
+      "interprete",
+      "necesitar"
+     ],
+     "nota": "Pregunta de sí o no: va con gesto interrogativo."
+    },
+    {
+     "e": "Espere un momento, por favor",
+     "s": [
+      "por-favor",
+      "espere",
+      "un-momento"
+     ]
+    }
+   ],
+   "ej": {
+    "g": "INTÉRPRETE CONFERENCIA AYUDAR MUCHO",
+    "e": "El intérprete ayudó mucho en la conferencia.",
+    "pg": 467
+   }
+  },
+  {
+   "id": "sintomas",
+   "n": "Preguntar qué siente",
+   "r": "Motivo de consulta y síntomas frecuentes.",
+   "s": [
+    "que-le-pasa",
+    "sentir",
+    "enfermo",
+    "doler",
+    "fiebre",
+    "tos",
+    "gripa",
+    "mareo",
+    "diarrea",
+    "desmayarse",
+    "respirar",
+    "infeccion",
+    "cuando",
+    "dia"
+   ],
+   "claves": [
+    {
+     "e": "¿Qué le pasa?",
+     "s": [
+      "que-le-pasa"
+     ]
+    },
+    {
+     "e": "¿Tiene fiebre?",
+     "s": [
+      "tu",
+      "fiebre",
+      "tener"
+     ],
+     "nota": "Pregunta de sí o no: va con gesto interrogativo."
+    },
+    {
+     "e": "¿Desde cuándo está enfermo?",
+     "s": [
+      "tu",
+      "enfermo",
+      "empezar",
+      "cuando"
+     ]
+    }
+   ],
+   "ej": {
+    "g": "PRO1 ENFERMO NECESITAR EXAMEN-MÉDICO",
+    "e": "Yo estoy enfermo, necesito un examen médico.",
+    "pg": 107
+   }
+  },
+  {
+   "id": "dolor",
+   "n": "Ubicar el dolor",
+   "r": "Pide siempre que señale el lugar, en su cuerpo o en el tablero.",
+   "s": [
+    "doler",
+    "donde",
+    "cabeza",
+    "boca",
+    "dientes",
+    "oreja",
+    "ojos",
+    "nariz",
+    "cuello",
+    "corazon",
+    "estomago",
+    "espalda",
+    "brazo",
+    "manos",
+    "piernas",
+    "pies"
+   ],
+   "claves": [
+    {
+     "e": "¿Dónde le duele?",
+     "s": [
+      "doler",
+      "donde"
+     ]
+    },
+    {
+     "e": "¿Le duele el estómago?",
+     "s": [
+      "tu",
+      "estomago",
+      "doler"
+     ],
+     "nota": "Pregunta de sí o no: va con gesto interrogativo."
+    },
+    {
+     "e": "¿Le duele mucho?",
+     "s": [
+      "doler",
+      "mucho"
+     ],
+     "nota": "La intensidad se ve en la cara. Confírmala con la escala del tablero."
+    }
+   ],
+   "ej": {
+    "g": "INDEX ESTÓMAGO DOLER MUCHO// INDEX ENFERMA",
+    "e": "Ella está enferma del estómago y le duele mucho.",
+    "pg": 23
+   }
+  },
+  {
+   "id": "examen",
+   "n": "Examinar",
+   "r": "Explica antes de tocar. Mientras examinas, la persona no puede ver tu cara ni tus manos.",
+   "s": [
+    "examen-medico",
+    "termometro",
+    "sangre",
+    "radiografia",
+    "respirar",
+    "sentarse",
+    "desvestirse",
+    "despacio",
+    "tranquilo",
+    "mostrar",
+    "ver",
+    "terminar"
+   ],
+   "claves": [
+    {
+     "e": "Voy a hacerle un examen",
+     "s": [
+      "yo",
+      "examen-medico",
+      "hacer"
+     ]
+    },
+    {
+     "e": "Siéntese, por favor",
+     "s": [
+      "por-favor",
+      "sentarse"
+     ]
+    },
+    {
+     "e": "Respire despacio",
+     "s": [
+      "respirar",
+      "despacio"
+     ]
+    }
+   ],
+   "ej": {
+    "g": "MÉDICO SEMANA-PASADO SANGRE EXAMEN PRO1",
+    "e": "Me hicieron un examen de sangre la semana pasada.",
+    "pg": 112
+   }
+  },
+  {
+   "id": "tratamiento",
+   "n": "Explicar el tratamiento",
+   "r": "Dosis, horario y duración van siempre también por escrito, con dibujos o reloj.",
+   "s": [
+    "medicamento",
+    "inyeccion",
+    "tomar",
+    "drogueria",
+    "hora",
+    "dia",
+    "noche",
+    "antes",
+    "despues",
+    "comer-comida",
+    "agua",
+    "dormir",
+    "descansar",
+    "uno",
+    "dos",
+    "tres"
+   ],
+   "claves": [
+    {
+     "e": "Tome el medicamento después de comer",
+     "s": [
+      "comer-comida",
+      "despues",
+      "medicamento",
+      "tomar"
+     ]
+    },
+    {
+     "e": "Descanse",
+     "s": [
+      "tu",
+      "descansar"
+     ]
+    },
+    {
+     "e": "Compre el medicamento en la droguería",
+     "s": [
+      "drogueria",
+      "medicamento",
+      "comprar"
+     ]
+    }
+   ],
+   "ej": {
+    "g": "PRO1 ENFERMO INFECCIÓN NECESITAR MEDICAMENTO(x2) INYECCIÓN DOS",
+    "e": "Para la infección debo tomar medicamentos y aplicarme dos inyecciones.",
+    "pg": 111
+   }
+  },
+  {
+   "id": "urgencias",
+   "n": "Urgencias",
+   "r": "No demores la atención por la comunicación: atiende y pide intérprete al mismo tiempo.",
+   "s": [
+    "urgente",
+    "ambulancia",
+    "hospital",
+    "ayudar-ayuda",
+    "infarto",
+    "fractura",
+    "sangre",
+    "desmayarse",
+    "respirar",
+    "cirugia",
+    "peligroso",
+    "acompanyar",
+    "llamar",
+    "rapido"
+   ],
+   "claves": [
+    {
+     "e": "La ambulancia ya viene",
+     "s": [
+      "ambulancia",
+      "venir",
+      "ya"
+     ]
+    },
+    {
+     "e": "¿Puede respirar bien?",
+     "s": [
+      "tu",
+      "respirar",
+      "poder",
+      "bien"
+     ],
+     "nota": "Pregunta de sí o no: va con gesto interrogativo."
+    },
+    {
+     "e": "Necesita una cirugía urgente",
+     "s": [
+      "tu",
+      "cirugia",
+      "necesitar",
+      "urgente"
+     ],
+     "nota": "Solo como aviso. El consentimiento requiere intérprete."
+    }
+   ],
+   "ej": {
+    "g": "URGENTE FAVOR LLAMAR HOSPITAL",
+    "e": "Por favor llame al hospital, ¡es urgente!",
+    "pg": 478
+   }
+  },
+  {
+   "id": "sexual",
+   "n": "Salud sexual y reproductiva",
+   "r": "Tema sensible: privacidad, intérprete aceptado por la persona y sin familiares interpretando.",
+   "s": [
+    "embarazo",
+    "mes",
+    "bebe",
+    "nacer",
+    "vagina",
+    "pene",
+    "hacer-el-amor",
+    "sida",
+    "toalla-higienica",
+    "abortar-aborto",
+    "abuso-sexual",
+    "privado"
+   ],
+   "claves": [
+    {
+     "e": "¿Está en embarazo?",
+     "s": [
+      "tu",
+      "embarazo"
+     ],
+     "nota": "Pregunta de sí o no: va con gesto interrogativo."
+    },
+    {
+     "e": "¿Cuántos meses tiene de embarazo?",
+     "s": [
+      "embarazo",
+      "mes",
+      "cuanto"
+     ]
+    }
+   ],
+   "ej": {
+    "g": "INDEX EMBARAZO CINCO MES",
+    "e": "Ella tiene cinco meses de embarazo.",
+    "pg": 35
+   }
+  },
+  {
+   "id": "mental",
+   "n": "Salud mental y emociones",
+   "r": "La expresión facial intensa es gramática de la lengua, no un signo clínico por sí sola.",
+   "s": [
+    "sentir",
+    "triste",
+    "deprimido",
+    "miedo",
+    "preocupar",
+    "llorar",
+    "solo",
+    "dormir",
+    "tranquilo",
+    "problema",
+    "alcoholismo",
+    "drogadiccion",
+    "ayudar-ayuda",
+    "psicologo"
+   ],
+   "claves": [
+    {
+     "e": "¿Cómo se siente?",
+     "s": [
+      "tu",
+      "sentir",
+      "como"
+     ]
+    },
+    {
+     "e": "¿Puede dormir bien?",
+     "s": [
+      "tu",
+      "dormir",
+      "bien"
+     ],
+     "nota": "Pregunta de sí o no: va con gesto interrogativo."
+    },
+    {
+     "e": "Quiero ayudarle",
+     "s": [
+      "yo",
+      "querer",
+      "ayudar-ayuda",
+      "tu"
+     ]
+    }
+   ],
+   "ej": {
+    "g": "PRO1 VER ÍNDEX TRISTE QUÉ-LE-PASA (?)",
+    "e": "La veo triste, ¿qué le pasa?",
+    "pg": 483
+   }
+  },
+  {
+   "id": "cierre",
+   "n": "Comprobar y despedirse",
+   "r": "Pide que explique con sus palabras o señas qué va a hacer. Un sí con la cabeza no basta.",
+   "s": [
+    "entender",
+    "no-entender",
+    "explicar",
+    "repetir",
+    "otra-vez",
+    "preguntar",
+    "dudar",
+    "proximo",
+    "semana",
+    "escribir",
+    "agradecer-decir-gracias-gracias-a",
+    "decir-adios"
+   ],
+   "claves": [
+    {
+     "e": "¿Entendió?",
+     "s": [
+      "tu",
+      "entender"
+     ],
+     "nota": "Después, pide: explíqueme usted."
+    },
+    {
+     "e": "¿Tiene preguntas?",
+     "s": [
+      "tu",
+      "preguntar",
+      "tener"
+     ],
+     "nota": "Pregunta de sí o no: va con gesto interrogativo."
+    },
+    {
+     "e": "Vuelva la próxima semana",
+     "s": [
+      "proximo",
+      "semana",
+      "venir"
+     ]
+    }
+   ],
+   "ej": {
+    "g": "DIARREA CONTROLAR NECESITAR AGUA MUCHO TOMAR",
+    "e": "Para controlar la diarrea es necesario beber mucha agua.",
+    "pg": 106
+   }
+  },
+  {
+   "id": "equipo",
+   "n": "El equipo de salud",
+   "r": "Para decir quién eres y a dónde debe ir.",
+   "s": [
+    "medico",
+    "enfermera",
+    "pediatra",
+    "odontologo",
+    "psicologo",
+    "fonoaudiologo",
+    "interprete",
+    "secretaria",
+    "hospital",
+    "drogueria",
+    "salud",
+    "sano"
+   ],
+   "claves": [
+    {
+     "e": "Soy médico",
+     "s": [
+      "yo",
+      "medico"
+     ]
+    },
+    {
+     "e": "El intérprete viene ya",
+     "s": [
+      "interprete",
+      "venir",
+      "ya"
+     ]
+    }
+   ],
+   "ej": {
+    "g": "PRO1 ENFERMO NECESITAR MÉDICO IR",
+    "e": "Estoy enfermo, necesito ir al médico.",
+    "pg": 231
+   }
+  }
+ ],
+ "faltan": [
+  "alergia",
+  "vómito",
+  "presión arterial",
+  "diabetes",
+  "asma",
+  "convulsión",
+  "vacuna",
+  "orinar",
+  "menstruación",
+  "consentimiento"
+ ],
+ "guia": [
+  {
+   "n": "Antes de la consulta",
+   "p": [
+    [
+     "Pregunta cómo prefiere comunicarse",
+     "LSC con intérprete, español escrito, lectura labial, audífonos o una combinación. No todas las personas sordas usan LSC ni leen español con fluidez.",
+     [
+      1,
+      5
+     ]
+    ],
+    [
+     "Consigue el intérprete con anticipación",
+     "Déjalo registrado en la cita. Ofrece agendar por canales distintos al teléfono.",
+     [
+      6
+     ]
+    ],
+    [
+     "Llama de forma visual",
+     "En la sala de espera usa pantalla, turno escrito o acércate. No dependas del altavoz.",
+     [
+      6
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Durante la consulta",
+   "p": [
+    [
+     "Mira y háblale a la persona, no al intérprete",
+     "Di «¿qué siente?», no «pregúntele qué siente».",
+     [
+      6
+     ]
+    ],
+    [
+     "Deja ver tu cara y tus manos",
+     "Si puedes, usa mascarilla transparente: conserva la expresión y los movimientos de la boca.",
+     [
+      7
+     ]
+    ],
+    [
+     "Cuida la luz y la posición",
+     "Siéntate de frente, bien iluminado y sin una ventana a tu espalda.",
+     []
+    ],
+    [
+     "Una cosa a la vez",
+     "Primero explica, luego muestra o examina. No se puede mirar una radiografía y al intérprete al mismo tiempo.",
+     []
+    ],
+    [
+     "No uses a familiares como intérpretes, y nunca a niños",
+     "Pueden malinterpretar información médica y se pierde privacidad.",
+     [
+      7
+     ]
+    ],
+    [
+     "Escribe solo mensajes cortos",
+     "El papel sirve para una indicación breve. Diagnósticos, riesgos y decisiones necesitan intérprete.",
+     [
+      7
+     ]
+    ]
+   ]
+  },
+  {
+   "n": "Antes de terminar",
+   "p": [
+    [
+     "Comprueba que se entendió",
+     "Pide que explique con sus palabras o señas qué hará en casa.",
+     [
+      6,
+      7
+     ]
+    ],
+    [
+     "Entrega las indicaciones por escrito",
+     "Frases cortas, sin tecnicismos, con horarios dibujados.",
+     [
+      6
+     ]
+    ],
+    [
+     "Consentimiento informado: con apoyos",
+     "Pregunta qué apoyos necesita. No lo obtengas con notas sueltas ni con esta página.",
+     [
+      6
+     ]
+    ],
+    [
+     "Anota la preferencia en la historia clínica",
+     "Así la próxima persona que atienda no empieza de cero.",
+     []
+    ]
+   ]
+  }
+ ],
+ "derechos": [
+  {
+   "n": "Las IPS deben incorporar intérprete",
+   "t": "La Ley 982 de 2005 (art. 8) pide incorporar poco a poco el servicio de intérprete en la atención al público, incluye a las instituciones prestadoras de salud y exige informar en un lugar visible dónde se presta.",
+   "u": "https://normograma.mintic.gov.co/mintic/compilacion/docs/ley_0982_2005.htm",
+   "f": "Ley 982 de 2005"
+  },
+  {
+   "n": "Negar los apoyos vulnera el derecho a la salud",
+   "t": "En la Sentencia T-412 de 2023, la Corte Constitucional protegió a un paciente sordo a quien no le permitieron usar el Centro de Relevo ni entrar con intérprete a su consulta.",
+   "u": "https://www.corteconstitucional.gov.co/relatoria/2023/t-412-23.htm",
+   "f": "Sentencia T-412 de 2023"
+  },
+  {
+   "n": "Los intérpretes oficiales tienen reconocimiento",
+   "t": "La Ley 982 de 2005 (art. 5) reserva la interpretación oficial a personas reconocidas por el Ministerio de Educación Nacional.",
+   "u": "https://normograma.mintic.gov.co/mintic/compilacion/docs/ley_0982_2005.htm",
+   "f": "Ley 982 de 2005"
+  }
+ ],
+ "recursos": [
+  {
+   "n": "Centro de Relevo (FENASCOL)",
+   "t": "Interpretación en línea entre personas sordas y oyentes. En 2026 funciona por convenios con entidades, ya no como servicio abierto del MinTIC. Pregunta si tu institución tiene convenio.",
+   "u": "https://fenascol.org.co",
+   "a": "fenascol.org.co"
+  },
+  {
+   "n": "Signos en Red (MinTIC)",
+   "t": "Llamadas con intérprete para contactos personales y del sector TIC. Según el MinTIC no cubre la atención en salud, y la vigencia de 2026 se anunció hasta el 31 de diciembre.",
+   "u": "https://ticsinbarreras.mintic.gov.co/791/w3-propertyvalue-339742.html",
+   "a": "ticsinbarreras.mintic.gov.co"
+  },
+  {
+   "n": "Diccionario virtual del INSOR",
+   "t": "Señas en video, con vocabulario más reciente que el diccionario impreso de 2006. Búscalo cuando falte una seña aquí.",
+   "u": "https://educativo.insor.gov.co/diccionario/",
+   "a": "educativo.insor.gov.co"
+  }
+ ],
+ "evidencia": [
+  {
+   "n": 1,
+   "c": "Yet AXJ, Hapuhinne V, Eu W, Chong EY, Palanisamy UD. Communication methods between physicians and Deaf patients: A scoping review. Patient Educ Couns. 2022;105(9):2841-9.",
+   "doi": "10.1016/j.pec.2022.05.001",
+   "h": "El intérprete profesional suele ser la opción preferida, aunque en la práctica se recurre mucho a la escritura y la lectura labial.",
+   "l": "Revisión de alcance de 10 artículos: describe el panorama, no mide eficacia."
+  },
+  {
+   "n": 2,
+   "c": "Rivas Velarde M, Izquierdo Martinez LC, Dalal J, Martinez-R A, Guevara Rojas KL, Parra Valero NA, et al. Video Remote Sign Language Interpreting and Health Communication for Deaf Patients: A Randomized Clinical Trial. JAMA Netw Open. 2026;9(2):e2557189.",
+   "doi": "10.1001/jamanetworkopen.2025.57189",
+   "h": "En un hospital público colombiano (n = 210), la interpretación remota por video ayudó a que los pacientes se expresaran (OR 1,90; IC 95 % 1,13-3,18), pero no mejoró de forma clara la comprensión de lo que decía el médico (OR 1,33; IC 95 % 0,79-2,23).",
+   "l": "Ensayo aleatorizado en un solo hospital. Tiene una corrección publicada: JAMA Netw Open. 2026;9(3):e265103."
+  },
+  {
+   "n": 3,
+   "c": "Dalal J, Izquierdo Martínez LC, Martínez-R A, Cuculick J, Groce N, Rivas Velarde M. Health disparities among Deaf communities from Colombia: assessing communication, technology and healthcare access. BMJ Glob Health. 2025;10(5).",
+   "doi": "10.1136/bmjgh-2024-018377",
+   "h": "Las personas sordas en Colombia presentan, en general, peores resultados en salud que las oyentes.",
+   "l": "Datos de encuestas: muestran asociación, no causa."
+  },
+  {
+   "n": 4,
+   "c": "Harris MJ, Atkinson JR, Judd K, Bergson M, Mummery CJ. Assessing Deaf patients in the neurology clinic. Pract Neurol. 2020;20(2):132-8.",
+   "doi": "10.1136/practneurol-2019-002422",
+   "h": "Orientaciones para la consulta de neurología con pacientes que usan lengua de señas británica.",
+   "l": "Revisión narrativa y experiencia de una clínica del Reino Unido."
+  },
+  {
+   "n": 5,
+   "c": "Crowe T. You're Deaf? Breaking through Myths for Effective Therapeutic Practice. J Soc Work Disabil Rehabil. 2017;16(3-4):230-46.",
+   "doi": "10.1080/1536710X.2017.1372239",
+   "h": "Los mitos sobre las personas sordas alteran lo que el clínico percibe y dañan la relación terapéutica.",
+   "l": "Revisión narrativa, contexto de Estados Unidos."
+  },
+  {
+   "n": 6,
+   "c": "Ministerio de Salud y Protección Social (Colombia). Recomendaciones generales para la atención de personas con discapacidad y/o víctimas del conflicto con discapacidad en el sector salud.",
+   "u": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/PES/recomendaciones-folleto-discapacidad.pdf",
+   "h": "Recomendaciones oficiales de trato y comunicación.",
+   "l": "Folleto institucional, sin fecha visible."
+  },
+  {
+   "n": 7,
+   "c": "New Jersey Division of the Deaf and Hard of Hearing. Guidance for Hospitals and Health Care Providers (versión en español). 2026.",
+   "u": "https://nj.gov/humanservices/ddhh/assets/documents/Guidance%20for%20Hospitals%20and%20Health%20Care%20Providers%20(SPAN)%20-%204-2026.pdf",
+   "h": "Intérpretes calificados, notas breves, mascarillas transparentes y comprobación de lo entendido.",
+   "l": "Guía de otro país: orienta la práctica, no es norma en Colombia."
+  }
+ ],
+ "prueba": [
+  {
+   "p": "La consulta es con intérprete. ¿A quién miras cuando preguntas por los síntomas?",
+   "o": [
+    "A la persona sorda",
+    "Al intérprete",
+    "Al familiar que la acompaña",
+    "A la historia clínica"
+   ],
+   "c": 0,
+   "x": "La conversación es con la persona. El intérprete solo transmite."
+  },
+  {
+   "p": "Llega un paciente sordo con su hija de 10 años, que sabe LSC. ¿Quién interpreta el diagnóstico?",
+   "o": [
+    "La hija, porque lo conoce bien",
+    "Un intérprete calificado",
+    "Nadie: basta con escribirlo",
+    "Un compañero que sabe algunas señas"
+   ],
+   "c": 1,
+   "x": "Nunca un niño. Los familiares pueden malinterpretar información médica y se pierde privacidad."
+  },
+  {
+   "p": "Explicaste el tratamiento y la persona asiente. ¿Qué haces?",
+   "o": [
+    "Cierro la consulta",
+    "Repito lo mismo más fuerte",
+    "Le pido que me explique qué hará en casa",
+    "Le entrego solo la fórmula"
+   ],
+   "c": 2,
+   "x": "Asentir no equivale a comprender. Pide que lo explique con sus palabras o señas."
+  },
+  {
+   "p": "¿Para qué sirve escribir en un papel?",
+   "o": [
+    "Para obtener el consentimiento informado",
+    "Para reemplazar al intérprete",
+    "Para nada, está prohibido",
+    "Para mensajes breves y directos"
+   ],
+   "c": 3,
+   "x": "Las notas sirven para lo corto. Lo complejo necesita intérprete."
+  },
+  {
+   "p": "Durante la entrevista, la persona sorda gesticula mucho con la cara. ¿Cómo lo interpretas?",
+   "o": [
+    "Como agitación",
+    "Como parte de su lengua",
+    "Como dolor intenso",
+    "Como enojo"
+   ],
+   "c": 1,
+   "x": "Los gestos faciales tienen función gramatical y expresiva en la LSC. Pregunta antes de concluir."
+  },
+  {
+   "p": "Vas a palpar el abdomen. ¿Cuándo explicas lo que harás?",
+   "o": [
+    "Mientras palpo",
+    "Al terminar",
+    "Antes de empezar, mirándonos de frente",
+    "No hace falta explicarlo"
+   ],
+   "c": 2,
+   "x": "Mientras examinas no puede verte la cara ni las manos."
+  },
+  {
+   "p": "Una IPS impide que entre el intérprete que trae el paciente. ¿Qué dice la jurisprudencia citada aquí?",
+   "o": [
+    "Que puede vulnerar el derecho a la salud",
+    "Que es decisión libre del médico",
+    "Que solo aplica en urgencias",
+    "Que el paciente debe leer los labios"
+   ],
+   "c": 0,
+   "x": "La Sentencia T-412 de 2023 amparó el derecho a la salud en un caso así."
+  },
+  {
+   "p": "Necesitas la seña de «alergia» y no aparece en este diccionario. ¿Qué haces?",
+   "o": [
+    "Invento una",
+    "Uso una seña de otro país",
+    "Escribo o muestro la palabra y confirmo con el intérprete",
+    "Omito la pregunta"
+   ],
+   "c": 2,
+   "x": "Las alergias son un dato de seguridad. No improvises ni lo omitas."
+  }
+ ],
+ "tablero": {
+  "rapidas": [
+   [
+    "Sí",
+    "si"
+   ],
+   [
+    "No",
+    "no"
+   ],
+   [
+    "No entiendo",
+    "no-entender"
+   ],
+   [
+    "Repita, por favor",
+    "repetir"
+   ],
+   [
+    "Más despacio",
+    "despacio"
+   ],
+   [
+    "Espere un momento",
+    "un-momento"
+   ],
+   [
+    "Necesito intérprete",
+    "interprete"
+   ],
+   [
+    "Me duele",
+    "doler"
+   ],
+   [
+    "Quiero escribir",
+    "escribir"
+   ],
+   [
+    "Tengo miedo",
+    "miedo"
+   ],
+   [
+    "Tengo sed",
+    "sed"
+   ],
+   [
+    "Necesito ir al baño",
+    "banyo"
+   ]
+  ],
+  "sintomas": [
+   [
+    "Dolor",
+    "doler"
+   ],
+   [
+    "Fiebre",
+    "fiebre"
+   ],
+   [
+    "Tos",
+    "tos"
+   ],
+   [
+    "Gripa",
+    "gripa"
+   ],
+   [
+    "Mareo",
+    "mareo"
+   ],
+   [
+    "Diarrea",
+    "diarrea"
+   ],
+   [
+    "Vómito",
+    ""
+   ],
+   [
+    "Me falta el aire",
+    "respirar",
+    1
+   ],
+   [
+    "Dolor en el pecho",
+    "corazon",
+    1
+   ],
+   [
+    "Desmayo",
+    "desmayarse",
+    1
+   ],
+   [
+    "Sangrado",
+    "sangre",
+    1
+   ],
+   [
+    "Debilidad de un lado del cuerpo",
+    "debil",
+    1
+   ],
+   [
+    "Picazón o ronchas",
+    ""
+   ],
+   [
+    "Visión borrosa",
+    "ojos"
+   ],
+   [
+    "No puedo dormir",
+    "dormir"
+   ],
+   [
+    "Tristeza",
+    "triste"
+   ]
+  ],
+  "tiempo": [
+   [
+    "Hoy",
+    "hoy"
+   ],
+   [
+    "Ayer",
+    "ayer"
+   ],
+   [
+    "Hace varios días",
+    "dia"
+   ],
+   [
+    "Hace semanas",
+    "semana"
+   ],
+   [
+    "Hace meses",
+    "mes"
+   ],
+   [
+    "Hace mucho tiempo",
+    "hace-mucho-tiempo"
+   ]
+  ],
+  "antecedentes": [
+   [
+    "Alergia a un medicamento",
+    ""
+   ],
+   [
+    "Embarazo",
+    "embarazo"
+   ],
+   [
+    "Diabetes",
+    ""
+   ],
+   [
+    "Presión alta",
+    ""
+   ],
+   [
+    "Asma",
+    ""
+   ],
+   [
+    "Problemas del corazón",
+    "corazon"
+   ],
+   [
+    "Convulsiones",
+    ""
+   ],
+   [
+    "Cáncer",
+    "cancer"
+   ],
+   [
+    "Cirugía reciente",
+    "cirugia"
+   ],
+   [
+    "Tomo medicamentos",
+    "medicamento"
+   ]
+  ],
+  "personal": [
+   [
+    "El intérprete viene en camino",
+    "interprete"
+   ],
+   [
+    "Voy a examinarlo",
+    "examen-medico"
+   ],
+   [
+    "Voy a tomar una muestra de sangre",
+    "sangre"
+   ],
+   [
+    "Le van a tomar una radiografía",
+    "radiografia"
+   ],
+   [
+    "Le voy a poner una inyección",
+    "inyeccion"
+   ],
+   [
+    "Respire profundo",
+    "respirar"
+   ],
+   [
+    "Abra la boca",
+    "boca"
+   ],
+   [
+    "Acuéstese aquí",
+    ""
+   ],
+   [
+    "No coma ni beba nada",
+    ""
+   ],
+   [
+    "Espere aquí",
+    "esperar"
+   ],
+   [
+    "¿Es alérgico a algo?",
+    ""
+   ],
+   [
+    "¿Qué medicamentos toma?",
+    "medicamento"
+   ],
+   [
+    "Señale dónde le duele",
+    "doler"
+   ],
+   [
+    "Explíqueme qué entendió",
+    "explicar"
+   ],
+   [
+    "Ya terminamos",
+    "terminar"
+   ]
+  ]
+ }
+}
