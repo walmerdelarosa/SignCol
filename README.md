@@ -10,9 +10,9 @@ Página web gratuita para aprender **lengua de señas colombiana (LSC)**, con un
 
 No usa cuentas, servidor, claves ni rastreadores.
 
-## Antes de publicarla
+## Derechos del contenido
 
-Las fotos y descripciones provienen del *Diccionario Básico de la Lengua de Señas Colombiana* (INSOR, Instituto Caro y Cuervo y Ministerio de Educación Nacional, 2006). El PDF no indica una licencia que autorice redistribuirlas. **Pide autorización antes de hacer público el repositorio o la página.** Hay una carta lista en [`docs/solicitud-permiso.md`](docs/solicitud-permiso.md).
+Las fotos, los dibujos y las descripciones provienen del *Diccionario Básico de la Lengua de Señas Colombiana* (INSOR, Instituto Caro y Cuervo y Ministerio de Educación Nacional, 2006) y pertenecen a sus titulares. El PDF no indica una licencia que autorice redistribuirlos: la autorización está **pendiente** ([carta de solicitud](docs/solicitud-permiso.md)). Este proyecto es independiente, educativo y sin ánimo de lucro. Si eres titular y quieres que se retire algo, abre un *issue*.
 
 ## Ver la página en tu computador
 
@@ -26,20 +26,10 @@ Abre <http://localhost:8000>.
 
 ## Publicar en GitHub Pages
 
-La carpeta tiene más de 1300 archivos. No uses «Upload files» en la web de GitHub, que admite pocos por carga. Usa Git o GitHub Desktop.
+1. En GitHub: **Settings → Pages → Deploy from a branch → `main` y `/ (root)` → Save**.
+2. Al cabo de unos minutos queda en <https://walmerdelarosa.github.io/SignCol/>.
 
-1. Crea en GitHub un repositorio vacío, sin README.
-2. Desde esta carpeta, que ya trae el historial de Git:
-
-   ```bash
-   git remote add origin https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-   git push -u origin main
-   ```
-
-3. En GitHub: **Settings → Pages → Deploy from a branch → `main` y `/ (root)` → Save**.
-4. Al cabo de unos minutos queda en `https://TU_USUARIO.github.io/TU_REPOSITORIO/`.
-
-En las cuentas gratuitas, GitHub Pages solo publica desde repositorios públicos.
+Para descargar el proyecto: `git clone https://github.com/walmerdelarosa/SignCol.git`
 
 ## Estructura
 
