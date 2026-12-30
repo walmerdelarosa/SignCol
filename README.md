@@ -1,81 +1,86 @@
-# Señar
+<p align="center">
+  <a href="https://walmerdelarosa.github.io/SignCol/"><img src="docs/imagenes/portada.webp" alt="Señar: aprende lengua de señas colombiana desde el celular" width="100%"></a>
+</p>
 
-Página web gratuita para aprender **lengua de señas colombiana (LSC)**, con un módulo para profesionales de la salud.
+<h3 align="center">1181 señas en tu bolsillo. Gratis, sin registro y sin anuncios.</h3>
 
-- **Diccionario:** 1181 señas con foto, instrucciones y forma de la mano. Buscador y 39 temas.
-- **Lecciones:** 16 unidades con tarjetas y prueba, más el alfabeto manual.
-- **Práctica:** repaso espaciado, pruebas por tema, lectura de deletreo y comparación con la cámara.
-- **Salud:** guía de atención, señas por momento de la consulta, tablero para que el paciente señale, derechos y recursos en Colombia, evidencia y autoevaluación.
-- Funciona sin conexión después de la primera visita. Las señas de salud quedan guardadas desde el inicio.
+<p align="center">
+  <a href="https://walmerdelarosa.github.io/SignCol/"><img src="docs/imagenes/probar.svg" alt="Probar ahora" height="56"></a>
+</p>
 
-No usa cuentas, servidor, claves ni rastreadores.
+**Señar** es un proyecto independiente para que más personas en Colombia puedan conversar en lengua de señas. Entras, buscas una palabra, ves cómo se hace y la practicas. En tu primera visita ya puedes saludar, presentarte y deletrear tu nombre.
 
-## Derechos del contenido
+---
 
-Las fotos, los dibujos y las descripciones provienen del *Diccionario Básico de la Lengua de Señas Colombiana* (INSOR, Instituto Caro y Cuervo y Ministerio de Educación Nacional, 2006) y pertenecen a sus titulares. El PDF no indica una licencia que autorice redistribuirlos: la autorización está **pendiente** ([carta de solicitud](docs/solicitud-permiso.md)). Este proyecto es independiente, educativo y sin ánimo de lucro. Si eres titular y quieres que se retire algo, abre un *issue*.
+## Busca cualquier palabra
 
-## Ver la página en tu computador
+<img src="docs/imagenes/diccionario.webp" alt="Mosaico de señas con un buscador que dice: ¿cómo se dice…?" width="100%">
 
-Necesitas Python 3. Abrir `index.html` con doble clic no funciona, porque el navegador bloquea la carga de datos.
+Escribe «fiebre», «gracias» o «hermano» y aparece la seña con su foto, la explicación paso a paso y la forma exacta de la mano. Son **39 temas**, de la familia a los animales. ¿Quieres comprobar si te sale bien? Abre la cámara y compárate con la foto.
 
-```bash
-python -m http.server 8000
-```
+## Aprende y que no se te olvide
 
-Abre <http://localhost:8000>.
+<img src="docs/imagenes/aprender.webp" alt="Escalera de repaso a 1, 3, 7, 14 y 30 días junto a una pregunta de práctica" width="100%">
 
-## Publicar en GitHub Pages
+- **16 lecciones cortas:** saludos, preguntas, números, familia, emociones y más.
+- **Repaso inteligente:** cada seña vuelve justo cuando empiezas a olvidarla.
+- **Alfabeto manual:** deletrea tu nombre y reta a tus ojos a leer palabras letra por letra.
 
-1. En GitHub: **Settings → Pages → Deploy from a branch → `main` y `/ (root)` → Save**.
-2. Al cabo de unos minutos queda en <https://walmerdelarosa.github.io/SignCol/>.
+## Hecho también para quienes cuidan
 
-Para descargar el proyecto: `git clone https://github.com/walmerdelarosa/SignCol.git`
+<img src="docs/imagenes/salud.webp" alt="Tablero con una silueta para señalar dónde duele, escala de dolor y señas de salud" width="100%">
 
-## Estructura
+Una persona sorda llega a consulta. ¿Cómo la recibes?
 
-```
-index.html            Página única
-css/estilos.css       Estilos, con modo claro y oscuro
-js/nucleo.js          Lógica sin interfaz (búsqueda, preguntas, repaso)
-js/datos.js           Carga de datos e imágenes
-js/estado.js          Progreso en el navegador
-js/practica.js        Tarjetas, cuestionario y deletreo
-js/vistas.js          Secciones generales
-js/salud.js           Módulo de salud
-datos/                senas.json, lecciones.json y salud.json
-img/                  Señas, alfabeto y configuraciones manuales
-herramientas/         extraer.py (PDF a datos) y empaquetar.py
-pruebas/              Pruebas automáticas
-docs/ y specs/        Ficha, principios, especificación y tareas
-```
+El **módulo de salud** reúne lo que necesitas para que se sienta bienvenida y acompañar el trabajo del intérprete:
 
-## Editar el contenido
-
-- **Lecciones:** `datos/lecciones.json`. Cada seña se nombra por su `id` de `senas.json`.
-- **Salud:** `datos/salud.json`.
-- **Volver a extraer el diccionario:** `pip install pymupdf pillow` y luego `python herramientas/extraer.py ruta/al.pdf`.
-- **Al publicar cambios en las fotos:** sube el número de `VERSION` en `sw.js`.
-
-## Pruebas
-
-Necesitas Node.js 22 o posterior.
-
-```bash
-npm test
-```
-
-## Límites
-
-- El diccionario es de 2006 y recoge señas de Bogotá y el Valle. Hay variación regional y señas que han cambiado.
-- Una foto no muestra ritmo ni expresión. Es un complemento de las clases con docentes sordos.
-- Las «señas clave» del módulo de salud son una propuesta **pendiente de validación** por personas sordas señantes o intérpretes.
-- No reemplaza a un intérprete ni sirve para obtener consentimiento informado.
-
-## Problemas comunes
-
-| Qué ves | Qué hacer |
+| | |
 |---|---|
-| «No se pudieron cargar las señas» | Usa el servidor local. No abras el archivo con doble clic. |
-| La página no muestra tus cambios | Recarga dos veces o borra los datos del sitio. |
-| La cámara no abre | Da permiso en el navegador. Solo funciona en `https` o `localhost`. |
-| Error 404 en GitHub Pages | Revisa que `index.html` esté en la raíz de `main` y espera unos minutos. |
+| **Señas por momento** | Diez grupos: recibir, preguntar síntomas, ubicar el dolor, examinar, explicar el tratamiento, urgencias y más |
+| **Tablero para señalar** | El paciente toca qué siente, dónde, cuánto y desde cuándo. La página arma el resumen en español |
+| **Guía de atención** | Qué hacer antes, durante y al terminar la consulta |
+| **Derechos y evidencia** | Normas colombianas y estudios, con sus referencias |
+
+<p align="center"><a href="https://walmerdelarosa.github.io/SignCol/#salud"><b>Entrar al módulo de salud</b></a> · <a href="https://walmerdelarosa.github.io/SignCol/#salud-tablero"><b>Abrir el tablero</b></a></p>
+
+## Por qué te va a gustar
+
+- **Funciona sin internet** después de la primera visita.
+- **Se instala como una app** en el celular o el computador.
+- **Es privada:** no pide cuenta ni guarda lo que señala un paciente.
+- **Es accesible:** se maneja con teclado y tiene modo oscuro.
+- **Es ligera:** HTML, CSS y JavaScript puros, sin dependencias.
+
+## Para desarrollar
+
+```bash
+git clone https://github.com/walmerdelarosa/SignCol.git
+cd SignCol
+python -m http.server 8000   # abre http://localhost:8000
+npm test                     # pruebas, con Node.js 22 o posterior
+```
+
+<details>
+<summary>Estructura del proyecto</summary>
+
+```
+index.html       Página única
+css/  js/        Estilos y lógica (el módulo de salud está en js/salud.js)
+datos/           Señas, lecciones y contenido de salud en JSON
+img/             Señas, alfabeto y formas de la mano
+herramientas/    extraer.py y empaquetar.py
+pruebas/         Pruebas automáticas
+docs/  specs/    Documentación
+```
+
+Las lecciones se editan en `datos/lecciones.json` y el módulo de salud en `datos/salud.json`. Si cambias fotos, sube el número de `VERSION` en `sw.js`.
+
+</details>
+
+¿Eres señante, intérprete o trabajas en salud? Tus ideas mejoran el proyecto: [abre un issue](https://github.com/walmerdelarosa/SignCol/issues).
+
+## Créditos
+
+Creado por [WALMER D'R](https://github.com/walmerdelarosa).
+
+Las fotos, los dibujos y las descripciones de las señas son del *Diccionario Básico de la Lengua de Señas Colombiana* (INSOR e Instituto Caro y Cuervo, 2006).
