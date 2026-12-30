@@ -1,0 +1,18 @@
+{"unidades":[
+{"id":"cortesia","n":"Saludar y agradecer","r":"Abre y cierra cualquier conversación.","s":["decir-hola","buenos-dias","buenas-tardes","buenas-noches","como-esta","bien","por-favor","agradecer-decir-gracias-gracias-a","de-nada","lo-siento","con-mucho-gusto","decir-adios"]},
+{"id":"personas","n":"Yo, tú y los demás","r":"Los pronombres se señalan en el espacio.","s":["yo","tu","el-ella","nosotros","ustedes","mio","tuyo","persona","hombre","mujer","ninyo","nombre"]},
+{"id":"comprension","n":"Asegurar que nos entendemos","r":"Lo primero que necesitas cuando algo no se entiende.","s":["si","no","entender","no-entender","saber","no-saber","repetir","despacio","otra-vez","un-momento","ayudar-ayuda","interprete"]},
+{"id":"preguntas","n":"Preguntar","r":"La cara también pregunta: fíjate en cejas y hombros.","s":["que","quien","cuando","donde","como","por-que","cuanto","cual","para-que","que-paso","que-le-pasa","que-es-eso"]},
+{"id":"numeros-1","n":"Números del 1 al 10","r":"Para edades, horas y cantidades.","s":["uno","dos","tres","cuatro","cinco","seis","siete","ocho","nueve","diez"]},
+{"id":"numeros-2","n":"Números del 11 al millón","r":"Los siguientes, con su propio movimiento.","s":["once","doce","trece","catorce","quince","dieciseis","diecisiete","dieciocho","diecinueve","cincuenta","cien","mil","millon"]},
+{"id":"familia","n":"Familia","r":"Quién es quién.","s":["familia","mama","papa","hijo","hermano","abuelo","tio","primo","esposo","novio","amigo","soltero"]},
+{"id":"dias","n":"Días de la semana","r":"De lunes a domingo.","s":["lunes","martes","miercoles","jueves","viernes","sabado","domingo","semana"]},
+{"id":"meses","n":"Meses del año","r":"Para fechas y cumpleaños.","s":["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"]},
+{"id":"tiempo","n":"Hablar del tiempo","r":"Muchos ejemplos del diccionario empiezan por aquí: primero cuándo, luego qué.","s":["hoy","ayer","manyana","ahora","antes","despues","siempre","nunca","dia","noche","hora","todavia","ya"]},
+{"id":"acciones","n":"Acciones de todos los días","r":"Verbos para armar tus primeras frases.","s":["necesitar","querer","poder","no-poder","tener","buscar","venir","esperar","empezar","terminar","trabajar-trabajo","estudiar","comer-comida","dormir"]},
+{"id":"sentimientos","n":"Cómo me siento","r":"La expresión facial es parte de la seña.","s":["contento","triste","miedo","bravo","cansado","aburrido","enamorar","preocupar","tranquilo","confundido","pena","amar-amor"]},
+{"id":"casa","n":"Casa y comida","r":"Lo que tienes alrededor.","s":["casa","cocina","banyo","cama","mesa","silla","puerta","agua","cafe","pan","arroz","huevo","leche","fruta"]},
+{"id":"ciudad","n":"Moverse por la ciudad","r":"Lugares y transporte.","s":["ciudad","calle","direccion","bus","taxi","carro","aeropuerto","banco","tienda","hospital","drogueria","cerca","lejos"]},
+{"id":"colores","n":"Colores","r":"Algunos se tocan en la cara.","s":["color","amarillo","azul","rojo","verde","blanco-colores","negro-colores","gris","morado","anaranjado","cafe-colores"]},
+{"id":"cultura","n":"Comunidad sorda","r":"Palabras para hablar de la lengua y su gente.","s":["sordo","oyente","hipoacusico","sordo-ciego","lengua-de-senyas","senyar-senya","oralizar","interprete","alfabeto-manual","fenascol","insor","audifono"]}
+]}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Señar, aprende LSC</title>
+<meta name="description" content="Página gratuita para aprender lengua de señas colombiana (LSC): diccionario con 1181 señas ilustradas, lecciones, práctica y un módulo para profesionales de la salud.">
+<meta name="theme-color" content="#2cc5bd">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="iconos/icono-192.png">
+<link rel="apple-touch-icon" href="iconos/icono-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <a class="marca" href="#inicio" aria-label="Señar, ir al inicio">Señar</a>
+  <nav class="menu" aria-label="Secciones">
+    <a href="#inicio"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Inicio</a>
+    <a href="#aprender"><svg viewBox="0 0 24 24"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14"/></svg>Aprender</a>
+    <a href="#diccionario"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>Diccionario</a>
+    <a href="#practicar"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5"/></svg>Practicar</a>
+    <a href="#salud"><svg viewBox="0 0 24 24"><path d="M9 4h6v5h5v6h-5v5H9v-5H4V9h5z"/></svg>Salud</a>
+  </nav>
+</header>
+<main id="contenido" tabindex="-1"><p class="cargando">Cargando las señas…</p></main>
+<footer class="pie">
+  <div>
+    <p><strong>Señar</strong> es un material de estudio. No reemplaza un curso con docentes sordos ni a un intérprete.</p>
+    <p>Fotos y descripciones: Instituto Nacional para Sordos (INSOR) e Instituto Caro y Cuervo, <cite>Diccionario Básico de la Lengua de Señas Colombiana</cite>, 2006.</p>
+    <p><a href="#lengua">Cómo funciona la LSC</a> <a href="#acerca">Fuentes, límites y privacidad</a></p>
+  </div>
+</footer>
+<div id="grande" class="grande" role="dialog" aria-modal="true" aria-label="Mensaje en grande" hidden></div>
+<div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+<noscript>Esta página necesita JavaScript para mostrar las señas.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
