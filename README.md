@@ -23,7 +23,7 @@ Escribe «fiebre», «gracias» o «hermano» y aparece la seña con su foto, la
 <img src="docs/imagenes/aprender.webp" alt="Escalera de repaso a 1, 3, 7, 14 y 30 días junto a una pregunta de práctica" width="100%">
 
 - **16 lecciones cortas:** saludos, preguntas, números, familia, emociones y más.
-- **Repaso inteligente:** cada seña vuelve justo cuando empiezas a olvidarla.
+- **Repaso inteligente:** practicas más lo que te cuesta y menos lo que ya dominas.
 - **Alfabeto manual:** deletrea tu nombre y reta a tus ojos a leer palabras letra por letra.
 
 ## Hecho también para quienes cuidan
@@ -34,18 +34,16 @@ Una persona sorda llega a consulta. ¿Cómo la recibes?
 
 El **módulo de salud** reúne lo que necesitas para que se sienta bienvenida y acompañar el trabajo del intérprete:
 
-| | |
-|---|---|
-| **Señas por momento** | Diez grupos: recibir, preguntar síntomas, ubicar el dolor, examinar, explicar el tratamiento, urgencias y más |
-| **Tablero para señalar** | El paciente toca qué siente, dónde, cuánto y desde cuándo. La página arma el resumen en español |
-| **Guía de atención** | Qué hacer antes, durante y al terminar la consulta |
-| **Derechos y evidencia** | Normas colombianas y estudios, con sus referencias |
+- **Señas por momento:** diez grupos: recibir, preguntar síntomas, ubicar el dolor, examinar, explicar el tratamiento, urgencias y más.
+- **Tablero para señalar:** el paciente toca qué siente, dónde, cuánto y desde cuándo. La página arma el resumen en español.
+- **Guía de atención:** qué hacer antes, durante y al terminar la consulta.
+- **Derechos y evidencia:** normas colombianas y estudios, con sus referencias.
 
 <p align="center"><a href="https://walmerdelarosa.github.io/SignCol/#salud"><b>Entrar al módulo de salud</b></a> · <a href="https://walmerdelarosa.github.io/SignCol/#salud-tablero"><b>Abrir el tablero</b></a></p>
 
 ## Por qué te va a gustar
 
-- **Funciona sin internet** después de la primera visita.
+- **Funciona sin internet:** las señas de salud y las que ya viste quedan guardadas en tu dispositivo.
 - **Se instala como una app** en el celular o el computador.
 - **Es privada:** no pide cuenta ni guarda lo que señala un paciente.
 - **Es accesible:** se maneja con teclado y tiene modo oscuro.
